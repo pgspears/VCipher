@@ -149,8 +149,6 @@ A built-in explanation for visitors:
 - How IC and chi-squared break it.
 - Exercises & ideas for class demos and puzzles.
 
-The README below deepens that with more historical and cryptographic context.
-
 ---
 
 ## How the Vigenère Cipher Works
@@ -247,9 +245,6 @@ So:
 - A “long key Vigenère” is **better than a short key** for puzzle difficulty,
 - But **still fundamentally broken** for any real-world security requirement.
 
-Use this phrasing when explaining it:  
-> “Vigenère with a long key is still a repeating-key polyalphabetic substitution cipher and is not considered cryptographically secure.”
-
 ---
 
 ## How Vigenère Is Broken
@@ -337,10 +332,6 @@ Examples: RSA, elliptic-curve schemes, lattice-based schemes.
   - Digital signatures,
   - Hybrid encryption.
 - Built on hard mathematical problems (factoring, discrete log, etc.).
-
-Positioning statement you can use:
-
-> “Vigenère is an elegant historical cipher and a great teaching tool. Modern cryptography relies on rigorously analyzed algorithms and protocols that do not repeat keys over structure-rich data in such a simple way.”
 
 ---
 
